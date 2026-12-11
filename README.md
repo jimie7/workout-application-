@@ -141,6 +141,9 @@ python app.py
 The application runs at:
 
 `http://127.0.0.1:5555`
+## Future Improvements
+- Implement user registration and login to allow users to manage their personal workout plans.
+- Generate reports showing users' workout history and progress over time.
 
 
 ## Author
